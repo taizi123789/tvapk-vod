@@ -13,6 +13,10 @@
 | 乘风TV | 1.0.1 | 影视点播 | [下载 APK](./%E4%B9%98%E9%A3%8ETV_1.0.1.apk?raw=true) |
 | 毒盒影视仓 | 5.0.44.1 | 影视点播 | [下载 APK](./%E6%AF%92%E7%9B%92%E5%BD%B1%E8%A7%86%E4%BB%93_5.0.44.1.apk?raw=true) |
 | 橘汁TV | 3.0.2.6 | 影视点播，兼有电视直播 | [下载 APK](./%E6%A9%98%E6%B1%81TV_3.0.2.6.apk?raw=true) |
-| 麦芽影视 | 3.0.1 | 影视点播，安装包显示名为 OKTV | [下载 APK](https://github.com/taizi123789/tvapk-vod/releases/download/batch-01/maiya-3.0.1.apk) |
 | 喵影视TV | 3.2.0 | 影视点播 | [下载 APK](./%E5%96%B5%E5%BD%B1%E8%A7%86TV_3.2.0.apk?raw=true) |
-| 欧歌影视（OK 影视内置本地版） | 2.6.5 | 影视点播 | [下载 APK](https://github.com/taizi123789/tvapk-vod/releases/download/batch-01/ouge-ok-2.6.5.apk) |
+
+## 收录规则
+
+- APK 按主要功能归入直播或点播仓库，内容相同的文件只收录一份。
+- 单个 APK 上限为 40 MiB（41,943,040 字节），超出上限的安装包跳过。
+- 收录的 APK 直接放在对应仓库的主分支，README 提供文件下载入口。
